@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-07T09:58:00-03:00",
+  "atualizadoEm": "2026-12-08T07:12:33-03:00",
   "prova": "2027-01-18",
   "teoriaPct": 91,
   "aulaAtual": 49,
-  "aulaAtualModulo": "Módulo 1 — Produtos de Investimentos",
+  "aulaAtualModulo": "Módulo 1 — revisando Produtos",
   "questoes": 0,
   "metaQuestoesTotal": 300,
   "metaHoje": {
     "aulas": 4,
     "questoes": 10,
-    "nota": "Fechar o Módulo 1 (faltam 4 aulas) e fazer 1 treino rápido de 5 questões"
+    "nota": "Zerar a teoria (aula de 1 min do Módulo 2) + 3 pré-provas da Reta Final; 2 treinos rápidos (10 questões) para destravar a prontidão"
   },
-  "semana": "Fechar revisão do Módulo 1 + iniciar pré-provas",
+  "semana": "Zerar teoria e iniciar pré-provas da Reta Final — eixo principal: questões",
   "vagasEnviadas": 15,
   "vagasRetornos": 3
 }
