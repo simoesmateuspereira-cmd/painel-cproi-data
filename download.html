@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Baixar Painel C-PRO I</title>
+<style>body{font-family:Arial,sans-serif;text-align:center;padding:40px 20px;background:#0d1117;color:#e6edf3}h2{color:#58a6ff}button{background:#1f6feb;color:#fff;border:none;padding:18px 44px;border-radius:10px;font-size:18px;cursor:pointer;margin-top:10px}#status{color:#8b949e;font-size:.9rem;margin-top:16px}.passo{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px;margin:14px auto;max-width:420px;text-align:left;font-size:.88rem;line-height:1.6}</style></head>
+<body>
+<h2>📱 Painel C-PRO I</h2>
+<p>Acompanhe seu progresso na certificação</p>
+<button onclick="baixar()">⬇️ Baixar APK (17 KB)</button>
+<p id="status"></p>
+<div class="passo"><b>📲 Como instalar:</b><br>1. Toque em <b>Baixar APK</b><br>2. Abra o arquivo baixado<br>3. Toque em <b>Instalar</b><br>4. Se pedir permissão: Configurações → Permitir desta fonte → volte e instale</div>
+<script>
+const B64 = "PLACEHOLDER_B64";
+function baixar(){
+  document.getElementById('status').textContent='Preparando o download...';
+  const bin=atob(B64);const arr=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);
+  const blob=new Blob([arr],{type:'application/vnd.android.package-archive'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='Painel-C-PRO-I.apk';
+  document.body.appendChild(a);a.click();a.remove();
+  document.getElementById('status').textContent='✅ Download iniciado! Abra o arquivo e toque em Instalar.';
+}
+</script></body></html>
