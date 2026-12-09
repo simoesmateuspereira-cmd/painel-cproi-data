@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-09T07:15:18-03:00",
+  "atualizadoEm": "2026-12-09T19:25:00-03:00",
   "prova": "2027-01-18",
-  "teoriaPct": 91,
-  "aulaAtual": 49,
-  "aulaAtualModulo": "Módulo 1 — revisando Produtos",
+  "teoriaPct": 100,
+  "aulaAtual": 102,
+  "aulaAtualModulo": "TODOS OS MÓDULOS CONCLUÍDOS 🎉",
   "questoes": 0,
   "metaQuestoesTotal": 300,
   "metaHoje": {
-    "aulas": 4,
-    "questoes": 10,
-    "nota": "Zerar a teoria (aula de 1 min do Módulo 2) + 3 pré-provas da Reta Final; 2 treinos rápidos (10 questões) para destravar a prontidão"
+    "aulas": 0,
+    "questoes": 15,
+    "nota": "Teoria 100% concluída! Fazer Simulado 1 (arquivo simulados/simulado-01.html) + 2 treinos rápidos na plataforma"
   },
-  "semana": "Zerar teoria e iniciar pré-provas da Reta Final — eixo principal: questões",
+  "semana": "FASE 1 — Destravar questões: 2 treinos rápidos/dia + 8 pré-provas da Reta Final até 13/12",
   "vagasEnviadas": 16,
   "vagasRetornos": 3
 }
