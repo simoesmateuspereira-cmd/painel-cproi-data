@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T19:25:00-03:00",
+  "atualizadoEm": "2026-12-10T07:17:36-03:00",
   "prova": "2027-01-18",
   "teoriaPct": 100,
   "aulaAtual": 102,
@@ -7,9 +7,9 @@
   "questoes": 0,
   "metaQuestoesTotal": 300,
   "metaHoje": {
-    "aulas": 0,
-    "questoes": 15,
-    "nota": "Teoria 100% concluída! Fazer Simulado 1 (arquivo simulados/simulado-01.html) + 2 treinos rápidos na plataforma"
+    "aulas": 2,
+    "questoes": 10,
+    "nota": "Fazer 2 pré-provas da Reta Final + 2 treinos rápidos (10 questões) e revisar os erros."
   },
   "semana": "FASE 1 — Destravar questões: 2 treinos rápidos/dia + 8 pré-provas da Reta Final até 13/12",
   "vagasEnviadas": 16,
